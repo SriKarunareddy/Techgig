@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta charset="utf-8" />
+  <title>Prompt This Into Existence!</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="modeBanner">Loading…</header>
+
+  <main>
+    <section id="alarmPanel" class="panel hidden">
+      <h1>Alarm</h1>
+      <input type="time" id="alarmTime" />
+      <button id="setAlarmBtn">Set Alarm</button>
+      <button id="cancelAlarmBtn">Cancel</button>
+      <div id="alarmStatus"></div>
+    </section>
+
+    <section id="stopwatchPanel" class="panel hidden">
+      <h1>Stopwatch</h1>
+      <div id="swDisplay">00:00.00</div>
+      <button id="swStart">Start</button>
+      <button id="swPause">Pause</button>
+      <button id="swReset">Reset</button>
+    </section>
+
+    <section id="timerPanel" class="panel hidden">
+      <h1>Timer</h1>
+      <input id="timerMin" type="number" min="0" placeholder="min">
+      <input id="timerSec" type="number" min="0" max="59" placeholder="sec">
+      <div id="timerDisplay">00:00</div>
+      <button id="tStart">Start</button>
+      <button id="tPause">Pause</button>
+      <button id="tReset">Reset</button>
+    </section>
+
+    <section id="weatherPanel" class="panel hidden">
+      <h1>Weather of the Day</h1>
+      <div id="weatherStatus">Fetching location…</div>
+      <div id="weatherData"></div>
+      <button id="retryWeather">Retry</button>
+    </section>
+  </main>
+
+  <audio id="beep" src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEA" preload="auto"></audio>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
